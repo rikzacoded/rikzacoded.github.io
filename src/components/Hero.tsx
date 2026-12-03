@@ -99,7 +99,7 @@ export default function Hero() {
 
         <motion.dl {...fade(0.5)} className="mt-14 flex w-full max-w-2xl justify-center divide-x divide-white/10">
           {stats.map((s) => (
-            <div key={s.label} className="px-2 sm:px-6">
+            <div key={s.label} className="max-w-[15rem] flex-1 px-2 sm:px-6">
               <dt className="sr-only">{s.label}</dt>
               <dd className="font-display text-3xl font-medium text-white sm:text-4xl">
                 {s.value}
