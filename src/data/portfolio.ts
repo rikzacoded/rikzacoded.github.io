@@ -22,7 +22,6 @@ export const site = {
 
 export const stats = [
   { value: "1", unit: "year", label: "Experience at NAYATEL" },
-  { value: "6", unit: "", label: "Frontend modules" },
   { value: "3", unit: "", label: "Projects shipped" },
 ];
 
