@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", ui-sans-serif, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+
+  --color-space-950: #04070e;
+  --color-space-900: #070c18;
+  --color-space-800: #0c1426;
+  --color-space-700: #15203a;
+  --color-mint: #5be49b;
+  --color-mint-soft: #a7f3c9;
+  --color-nebula: #a78bfa;
+  --color-sky: #60a5fa;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: var(--color-space-950);
+  color-scheme: dark;
+}
+
+body {
+  @apply font-sans text-slate-300 antialiased;
+}
+
+::selection {
+  background: rgb(91 228 155 / 0.3);
+  color: white;
+}
+
+/* faint blueprint grid behind the content */
+.grid-overlay {
+  background-image:
+    linear-gradient(rgb(148 163 184 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(148 163 184 / 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 30%, transparent 80%);
+}
+
+/* the planet horizon under the hero */
+.planet {
+  background:
+    radial-gradient(circle at 50% 0%, rgb(96 165 250 / 0.22), transparent 45%),
+    radial-gradient(circle at 30% 20%, #0f2a5c 0%, #081834 35%, #050b18 70%);
+  box-shadow:
+    0 -8px 60px 6px rgb(59 130 246 / 0.35),
+    0 -2px 12px rgb(147 197 253 / 0.55),
+    inset 0 6px 28px rgb(96 165 250 / 0.45);
+}
+
+.glass {
+  @apply rounded-2xl border border-white/[0.07] bg-space-800/60 backdrop-blur-md;
+}
+
+.card-hover {
+  @apply transition duration-300 hover:-translate-y-1 hover:border-mint/30 hover:shadow-[0_10px_40px_-12px_rgb(91_228_155_/_0.25)];
+}
+
+.chip {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs font-medium text-slate-300;
+}
+
+.caret {
+  animation: blink 1.1s steps(1) infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .caret { animation: none; }
+}
