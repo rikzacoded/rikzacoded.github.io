@@ -83,7 +83,7 @@ export const projects: Project[] = [
     title: "TVaaS",
     subtitle: "Video Streaming Administration Platform",
     context: "NAYATEL",
-    year: "2025",
+    years: "2025",
     tags: ["Frontend Engineering", "Production App"],
     description:
       "An admin platform for running Live TV and Video on Demand operations: movie submissions, billing record search, VOD and Live TV content filtering, media navigation and content updates. I built six of its frontend modules from Figma designs, created reusable components and connected them to backend APIs with Redux Toolkit and RTK Query.",
