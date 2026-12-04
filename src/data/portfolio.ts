@@ -5,7 +5,7 @@ export const site = {
   title: "Full-Stack Developer",
   url: "https://portfolio.lehrefishan.com",
   tagline:
-    "I build modern web applications with React, Next.js and TypeScript, from Figma designs and reusable components through to API integration and deployment.",
+    "Building modern web applications with React, Next.js and API integration, backed by professional software development experience..",
   openToWork: true,
   email: "rikzafaf@gmail.com",
   phone: "+92 305 8684301",
@@ -87,7 +87,7 @@ export const projects: Project[] = [
     tags: ["Frontend Engineering", "Production App"],
     description:
       "An admin platform for running Live TV and Video on Demand operations: movie submissions, billing record search, VOD and Live TV content filtering, media navigation and content updates. I built six of its frontend modules from Figma designs, created reusable components and connected them to backend APIs with Redux Toolkit and RTK Query.",
-    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query", "Shadcn UI"],
     image: "/projects/nayatel.webp",
     imageAlt: "NAYATEL logo",
     imageFit: "contain",
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     tags: ["Frontend Development", "UI Implementation"],
     description:
       "A music platform for discovering talent and applying for auditions as a vocalist or instrumentalist. I built the interface with an introductory splash screen, carousel sections and audition forms, using a purple visual theme and reusable shadcn/ui components.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Vercel"],
     image: "/projects/singstruments.webp",
     imageAlt: "Singstruments home page with a guitarist on stage and audition buttons",
     liveUrl: "https://singstruments-weld.vercel.app/",
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     tags: ["Full-Stack Development", "API Integration"],
     description:
       "A Netflix-inspired clone built to practise full-stack development. React components handle navigation, genre-based movie carousels and the FAQ section, with movie data fetched from the OMDb API. A Node.js and Express.js backend verifies sign-in credentials against user records stored in PostgreSQL, and there is a forgot-password flow.",
-    stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "OMDb API"],
+    stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "OMDb API", "JavaScript", "Framer Motion", "Postman", "Vercel"],
     image: "/projects/netflix-clone.webp",
     imageAlt: "Sign-in page of the Netflix Clone project",
     liveUrl: "https://netflix-9zm6.vercel.app/",
@@ -130,12 +130,9 @@ export const experience = [
     location: "Islamabad",
     period: "Sep 2024 to Jun 2025",
     points: [
-      "Built six frontend modules for TVaaS (TV as a Service), a Live TV and VOD administration platform, from Figma designs using React.js, Next.js, TypeScript and Tailwind CSS.",
-      "Created reusable UI components and integrated backend APIs with Redux Toolkit and RTK Query.",
-      "Worked with the backend and UI/UX teams to deliver production-ready features for content operations, refining interfaces through debugging and review.",
-      "Built Singstruments, a music audition platform, as a practice project during the internship.",
+      "As a Software Development Intern at NAYATEL, I contributed to TVaaS (TV as a Service), a video streaming administration platform for Live TV and Video on Demand (VOD). Developed six frontend modules, translating Figma designs into functional interfaces with React.js, Next.js, TypeScript, and Tailwind CSS. Built reusable UI components, integrated backend APIs using Redux Toolkit and RTK Query, and refined interfaces through debugging & iteration. Collaborated with backend and UI/UX teams to deliver production-ready features for content operations and core platform workflows.",
     ],
-    stack: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query"],
+    stack: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query", "Vercel", "JavaScript"],
   },
 ];
 
