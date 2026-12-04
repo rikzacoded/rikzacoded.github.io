@@ -96,7 +96,7 @@ export const projects: Project[] = [
   {
     title: "Singstruments",
     subtitle: "Music Talent & Audition Platform",
-     context: "SIT Project"
+     context: "SIT Project",
     years: "2025",
     tags: ["Frontend Development", "UI Implementation"],
     description:
@@ -110,7 +110,7 @@ export const projects: Project[] = [
   {
     title: "Netflix Clone",
     subtitle: "Full-Stack Movie Discovery App",
-    context: "SIT Project"
+    context: "SIT Project",
     years: "2024 to 2025",
     tags: ["Full-Stack Development", "API Integration"],
     description:
