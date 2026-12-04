@@ -50,7 +50,7 @@ export const capabilities = [
     title: "API Integration & State",
     icon: "server",
     text: "Connecting interfaces to backend services, managing app state and handling async data fetching.",
-    tags: ["Redux Toolkit", "RTK Query", "REST API integration", "Async data fetching", "Postman", "Vercel"],
+    tags: ["Redux Toolkit", "RTK Query", "REST API integration", "Async data fetching", "Postman"],
   },
 ];
 
