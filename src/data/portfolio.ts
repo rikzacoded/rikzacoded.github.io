@@ -142,9 +142,8 @@ export const education = [
     school: "Foundation University Islamabad",
     period: "2021 to 2025",
     courses: [
-      "Programming Fundamentals", "OOP", "Data Structures & Algorithms", "Web Engineering Technologies",
-      "Database Systems", "Software Engineering", "Operating Systems", "Artificial Intelligence",
-      "Machine Learning", "Data Science",
+      "OOP", "Data Structures & Algorithms", "Web Engineering Technologies",
+      "Database Systems",
     ],
   },
 ];
