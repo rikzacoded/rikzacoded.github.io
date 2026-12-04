@@ -87,7 +87,7 @@ export const projects: Project[] = [
     tags: ["Frontend Engineering", "Production App"],
     description:
       "An admin platform for running Live TV and Video on Demand operations: movie submissions, billing record search, VOD and Live TV content filtering, media navigation and content updates. I built six of its frontend modules from Figma designs, created reusable components and connected them to backend APIs with Redux Toolkit and RTK Query.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query", "Shadcn UI"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit", "RTK Query", "Shadcn UI", "Vercel"],
     image: "/projects/nayatel.webp",
     imageAlt: "NAYATEL logo",
     imageFit: "contain",
